@@ -1,0 +1,37 @@
+{
+  "timeout_seconds": 15,
+  "delay_seconds": 1.0,
+  "max_retries": 2,
+  "default_site": "exemplo_lista",
+  "sites": {
+    "exemplo_lista": {
+      "url": "https://quotes.toscrape.com/",
+      "renderizador": "requests",
+      "modo": "lista",
+      "seletor_item": ".quote",
+      "coletar_resumo_pagina": false,
+      "deduplicar_por": ["citacao", "autor"],
+      "paginacao": {
+        "ativo": false,
+        "parametro": "page",
+        "inicio": 2,
+        "fim": 3
+      },
+      "campos": {
+        "citacao": { "seletor": ".text", "tipo": "texto" },
+        "autor": { "seletor": ".author", "tipo": "texto" },
+        "tags": { "seletor": ".tags .tag", "tipo": "lista_texto" }
+      }
+    },
+    "exemplo_js": {
+      "url": "https://example.com",
+      "renderizador": "playwright",
+      "modo": "pagina_unica",
+      "coletar_resumo_pagina": true,
+      "campos": {
+        "titulo_pagina": { "seletor": "title", "tipo": "texto" },
+        "titulo_h1": { "seletor": "h1", "tipo": "texto" }
+      }
+    }
+  }
+}

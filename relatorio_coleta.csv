@@ -1,0 +1,7 @@
+﻿data_hora,url,status,titulo,tamanho_bytes,observacao
+2026-12-04 21:07:05,https://example.com,200,Example Domain,577,OK
+2026-12-04 21:07:05,https://httpbin.org/html,200,Sem titulo,3741,OK
+2026-12-04 21:09:54,https://example.com,200,Example Domain,577,OK
+2026-12-04 21:09:54,https://httpbin.org/html,200,Sem titulo,3741,OK
+2026-12-04 21:12:33,https://example.com,200,577,OK,Example Domain,,This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.
+2026-12-04 21:12:35,https://httpbin.org/html,200,3741,OK,,Herman Melville - Moby-Dick,"Availing himself of the mild, summer-cool weather that now reigned in these latitudes, and in preparation for the peculiarly active pursuits shortly to be anticipated, Perth, the begrimed, blistered old blacksmith, had not removed his portable forge "

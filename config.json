@@ -1,0 +1,14 @@
+{
+  "urls_file": "urls.txt",
+  "csv_output": "relatorio_coleta.csv",
+  "xlsx_output": "relatorio_coleta.xlsx",
+  "log_output": "coleta_pro.log",
+  "timeout_seconds": 15,
+  "delay_seconds": 1.0,
+  "max_retries": 2,
+  "selectors": {
+    "titulo": "title",
+    "cabecalho_h1": "h1",
+    "primeiro_paragrafo": "p"
+  }
+}
