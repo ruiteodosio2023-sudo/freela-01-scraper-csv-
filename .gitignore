@@ -6,3 +6,9 @@ venv/
 *.log
 resultado_universal.*
 relatorio_coleta.xlsx
+resultado_universal.*
+links_arquivos.csv
+tabelas_itens.csv
+metadados_estaticos.csv
+coletor_universal.log
+__pycache__/
